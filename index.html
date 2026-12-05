@@ -1,0 +1,674 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ROOTCAUSE - An interactive engineering reasoning and debugging laboratory for embedded systems students.">
+
+    <meta name="author" content="Salsabil Rais">
+
+    <title>ROOTCAUSE | Engineering Reasoning Lab</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                ROOT<span>CAUSE</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="navHome">Home</a></li>
+                <li><a href="#training" data-i18n="navTraining">Training Lab</a></li>
+                <li><a href="#real-project" data-i18n="navReal">Real Project Lab</a></li>
+                <li><a href="#about" data-i18n="navAbout">About</a></li>
+            </ul>
+
+            <select id="language-selector" aria-label="Language">
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="ar">العربية</option>
+            </select>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= HOME ================= -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="section-label" data-i18n="heroLabel">
+                    THE ENGINEERING REASONING LAB
+                </p>
+
+                <h1 data-i18n="heroTitle">
+                    Stop guessing. Start thinking like an engineer.
+                </h1>
+
+                <p class="hero-description" data-i18n="heroDescription">
+                    Artificial intelligence can give you answers.
+                    ROOTCAUSE helps you develop the skills
+                    to discover them yourself.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#training"
+                       class="btn btn-primary"
+                       data-i18n="startChallenge">
+                        Start your first challenge
+                    </a>
+
+                    <a href="#real-project"
+                       class="btn btn-secondary"
+                       data-i18n="investigateProject">
+                        Investigate your project
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="methodology">
+
+                <div class="method-step">
+                    <span>01</span>
+                    <h3 data-i18n="think">Think</h3>
+                </div>
+
+                <div class="method-step">
+                    <span>02</span>
+                    <h3 data-i18n="measure">Measure</h3>
+                </div>
+
+                <div class="method-step">
+                    <span>03</span>
+                    <h3 data-i18n="understand">Understand</h3>
+                </div>
+
+                <div class="method-step">
+                    <span>04</span>
+                    <h3 data-i18n="solve">Solve</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRAINING LAB ================= -->
+
+        <section id="training" class="section">
+
+            <div class="section-heading">
+
+                <p class="section-label" data-i18n="virtualLab">
+                    VIRTUAL ENGINEERING LAB
+                </p>
+
+                <h2 data-i18n="trainingTitle">Training Lab</h2>
+
+                <p data-i18n="trainingDescription">
+                    Investigate realistic engineering failures,
+                    collect evidence and discover the root cause.
+                </p>
+
+            </div>
+
+            <div class="challenge-grid">
+
+                <!-- Challenge 1 -->
+
+                <article class="challenge-card">
+
+                    <span class="difficulty beginner"
+                          data-i18n="beginner">
+                        Beginner
+                    </span>
+
+                    <p class="case-number">CASE 01</p>
+
+                    <h3 data-i18n="challenge1Title">
+                        The Silent Sensor
+                    </h3>
+
+                    <p class="technology">
+                        ESP32 · MPU6050 · I²C
+                    </p>
+
+                    <p data-i18n="challenge1Description">
+                        An ESP32 cannot communicate with its
+                        motion sensor. Investigate the failure.
+                    </p>
+
+                    <button class="btn btn-primary"
+                            data-challenge="sensor"
+                            data-i18n="launchChallenge">
+                        Launch challenge
+                    </button>
+
+                </article>
+
+
+                <!-- Challenge 2 -->
+
+                <article class="challenge-card">
+
+                    <span class="difficulty intermediate"
+                          data-i18n="intermediate">
+                        Intermediate
+                    </span>
+
+                    <p class="case-number">CASE 02</p>
+
+                    <h3 data-i18n="challenge2Title">
+                        The Frozen Robot
+                    </h3>
+
+                    <p class="technology">
+                        ESP32 · L298N · PWM
+                    </p>
+
+                    <p data-i18n="challenge2Description">
+                        A mobile robot receives commands,
+                        but its motors refuse to rotate.
+                    </p>
+
+                    <button class="btn btn-primary"
+                            data-challenge="robot"
+                            data-i18n="launchChallenge">
+                        Launch challenge
+                    </button>
+
+                </article>
+
+
+                <!-- Challenge 3 -->
+
+                <article class="challenge-card">
+
+                    <span class="difficulty advanced"
+                          data-i18n="advanced">
+                        Advanced
+                    </span>
+
+                    <p class="case-number">CASE 03</p>
+
+                    <h3 data-i18n="challenge3Title">
+                        The Lost Satellite
+                    </h3>
+
+                    <p class="technology">
+                        CubeSat · IMU · ADCS
+                    </p>
+
+                    <p data-i18n="challenge3Description">
+                        A nanosatellite reports an incorrect
+                        orientation. Discover what went wrong.
+                    </p>
+
+                    <button class="btn btn-primary"
+                            data-challenge="satellite"
+                            data-i18n="launchChallenge">
+                        Launch challenge
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INVESTIGATION WORKSPACE ================= -->
+
+        <section id="investigation" class="section" hidden>
+
+            <div class="section-heading">
+
+                <p class="section-label" data-i18n="activeInvestigation">
+                    ACTIVE INVESTIGATION
+                </p>
+
+                <h2 id="investigation-title"></h2>
+
+                <p id="investigation-description"></p>
+
+            </div>
+
+            <div class="investigation-grid">
+
+                <!-- System visualization -->
+
+                <div class="panel">
+
+                    <h3 data-i18n="systemOverview">
+                        System overview
+                    </h3>
+
+                    <div id="system-diagram"></div>
+
+                </div>
+
+
+                <!-- Initial hypothesis -->
+
+                <div class="panel">
+
+                    <h3 data-i18n="initialHypothesis">
+                        Initial hypothesis
+                    </h3>
+
+                    <div id="hypothesis-options"></div>
+
+                    <label for="initial-confidence"
+                           data-i18n="confidenceLevel">
+                        Confidence level
+                    </label>
+
+                    <input type="range"
+                           id="initial-confidence"
+                           min="0"
+                           max="100"
+                           value="50">
+
+                    <output id="initial-confidence-value"
+                            for="initial-confidence">
+                        50%
+                    </output>
+
+                    <button id="confirm-hypothesis"
+                            class="btn btn-primary"
+                            data-i18n="confirmHypothesis">
+                        Confirm hypothesis
+                    </button>
+
+                </div>
+
+
+                <!-- Diagnostic tools -->
+
+                <div class="panel">
+
+                    <h3 data-i18n="diagnosticTools">
+                        Diagnostic tools
+                    </h3>
+
+                    <div id="diagnostic-tools"></div>
+
+                </div>
+
+
+                <!-- Evidence -->
+
+                <div class="panel">
+
+                    <h3 data-i18n="collectedEvidence">
+                        Collected evidence
+                    </h3>
+
+                    <div id="evidence-list" aria-live="polite"></div>
+
+                    <label for="current-confidence"
+                           data-i18n="updatedConfidence">
+                        Updated confidence
+                    </label>
+
+                    <input type="range"
+                           id="current-confidence"
+                           min="0"
+                           max="100"
+                           value="50">
+
+                    <output id="current-confidence-value"
+                            for="current-confidence">
+                        50%
+                    </output>
+
+                </div>
+
+            </div>
+
+
+            <!-- Serial monitor -->
+
+            <div class="panel serial-monitor">
+
+                <h3 data-i18n="serialMonitor">
+                    Virtual serial monitor
+                </h3>
+
+                <pre id="serial-output" aria-live="polite"></pre>
+
+            </div>
+
+
+            <!-- Final diagnosis -->
+
+            <div class="panel">
+
+                <h3 data-i18n="finalDiagnosis">
+                    Final diagnosis
+                </h3>
+
+                <div id="diagnosis-options"></div>
+
+                <label for="diagnosis-reason"
+                       data-i18n="justifyDiagnosis">
+                    Justify your diagnosis
+                </label>
+
+                <textarea id="diagnosis-reason"
+                          rows="4"
+                          required></textarea>
+
+                <button id="submit-diagnosis"
+                        class="btn btn-primary"
+                        data-i18n="submitDiagnosis">
+                    Submit diagnosis
+                </button>
+
+                <div id="diagnosis-feedback" aria-live="polite"></div>
+
+            </div>
+
+            <button id="exit-investigation"
+                    class="btn btn-secondary"
+                    data-i18n="returnTraining">
+                Return to Training Lab
+            </button>
+
+        </section>
+
+
+        <!-- ================= REAL PROJECT LAB ================= -->
+
+        <section id="real-project" class="section">
+
+            <div class="section-heading">
+
+                <p class="section-label" data-i18n="yourInvestigation">
+                    YOUR OWN INVESTIGATION
+                </p>
+
+                <h2 data-i18n="realProjectTitle">
+                    Real Project Lab
+                </h2>
+
+                <p data-i18n="realProjectDescription">
+                    Don't ask for the answer immediately.
+                    Start by understanding your problem.
+                </p>
+
+            </div>
+
+            <form id="project-form" class="panel">
+
+                <div class="form-group">
+
+                    <label for="problem"
+                           data-i18n="describeProblem">
+                        Describe your technical problem
+                    </label>
+
+                    <textarea id="problem"
+                              rows="4"
+                              required></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="expected"
+                           data-i18n="expectedBehavior">
+                        What did you expect to happen?
+                    </label>
+
+                    <textarea id="expected"
+                              rows="3"
+                              required></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="observed"
+                           data-i18n="observedBehavior">
+                        What actually happened?
+                    </label>
+
+                    <textarea id="observed"
+                              rows="3"
+                              required></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="subsystem"
+                           data-i18n="suspectedSubsystem">
+                        Suspected subsystem
+                    </label>
+
+                    <select id="subsystem" required>
+
+                        <option value="unknown"
+                                data-i18n="unknown">
+                            Not sure yet
+                        </option>
+
+                        <option value="hardware"
+                                data-i18n="hardware">
+                            Hardware
+                        </option>
+
+                        <option value="firmware"
+                                data-i18n="firmware">
+                            Firmware
+                        </option>
+
+                        <option value="power"
+                                data-i18n="power">
+                            Power supply
+                        </option>
+
+                        <option value="communication"
+                                data-i18n="communication">
+                            Communication
+                        </option>
+
+                        <option value="control"
+                                data-i18n="control">
+                            Control algorithm
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="project-hypothesis"
+                           data-i18n="initialHypothesis">
+                        Initial hypothesis
+                    </label>
+
+                    <textarea id="project-hypothesis"
+                              rows="3"
+                              required></textarea>
+
+                </div>
+
+                <button type="submit"
+                        class="btn btn-primary"
+                        data-i18n="startInvestigation">
+                    Start investigation
+                </button>
+
+            </form>
+
+            <div id="project-investigation" hidden></div>
+
+        </section>
+
+
+        <!-- ================= INVESTIGATION REPORT ================= -->
+
+        <section id="report" class="section" hidden>
+
+            <div class="section-heading">
+
+                <h2 data-i18n="reportTitle">
+                    Investigation report
+                </h2>
+
+            </div>
+
+            <div id="report-content" class="panel"></div>
+
+            <button id="download-report"
+                    class="btn btn-primary"
+                    data-i18n="downloadReport">
+                Download report
+            </button>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section id="about" class="section">
+
+            <div class="section-heading">
+
+                <p class="section-label" data-i18n="ourMission">
+                    OUR MISSION
+                </p>
+
+                <h2 data-i18n="aboutTitle">
+                    Why ROOTCAUSE?
+                </h2>
+
+                <p data-i18n="aboutDescription">
+                    ROOTCAUSE promotes independent thinking,
+                    intellectual autonomy and evidence-based
+                    engineering in the age of artificial intelligence.
+                </p>
+
+            </div>
+
+            <div class="developer-card">
+
+                <div class="developer-avatar">
+                    SR
+                </div>
+
+                <div class="developer-info">
+
+                    <p class="section-label" data-i18n="meetDeveloper">
+                        MEET THE DEVELOPER
+                    </p>
+
+                    <h2>Salsabil Rais</h2>
+
+                    <p class="developer-role"
+                       data-i18n="developerRole">
+                        Creator & Developer of ROOTCAUSE
+                    </p>
+
+                    <p data-i18n="developerEducation">
+                        Bachelor's student in Embedded Systems
+                        at FST Tangier, Morocco.
+                    </p>
+
+                    <p data-i18n="developerExperience">
+                        ADCS & Navigation Subsystem Lead
+                        in a 2U CubeSat project.
+                    </p>
+
+                    <p data-i18n="developerBio">
+                        Passionate about embedded systems,
+                        robotics, IoT and aerospace technology.
+                        I created ROOTCAUSE to help future
+                        engineers become independent thinkers
+                        and confident problem solvers.
+                    </p>
+
+                    <div class="contact-links">
+
+                        <a href="https://linkedin.com/in/salsabil-rais"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+
+                        <a href="https://github.com/SalsabilRais"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub
+                        </a>
+
+                        <a href="https://salsabilrais.github.io/Portfolio"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Portfolio
+                        </a>
+
+                        <a href="mailto:salsabil.rais.es@gmail.com">
+                            Email
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            ROOT<span>CAUSE</span>
+        </a>
+
+        <p data-i18n="footerTagline">
+            Think. Measure. Understand. Solve.
+        </p>
+
+        <p data-i18n="copyright">
+            © 2026 ROOTCAUSE — Developed by Salsabil Rais.
+        </p>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT FILES ================= -->
+
+    <script src="translations.js" defer></script>
+    <script src="challenges.js" defer></script>
+    <script src="app.js" defer></script>
+
+</body>
+
+</html>

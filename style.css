@@ -1,0 +1,1011 @@
+
+/* =========================================
+   ROOTCAUSE
+   Developed by Salsabil Rais
+   Engineering Reasoning Lab
+   ========================================= */
+
+
+/* ========== 1. GLOBAL VARIABLES ========== */
+
+:root {
+    --background: #0c111b;
+    --surface: #111a28;
+    --panel: #172233;
+    --accent: #36dfb4;
+    --accent-hover: #25cba0;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #293648;
+
+    --success: #36dfb4;
+    --warning: #fbbf24;
+    --danger: #f87171;
+
+    --radius: 14px;
+    --transition: 0.25s ease;
+}
+
+
+/* ========== 2. GLOBAL RESET ========== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+::selection {
+    background: var(--accent);
+    color: var(--background);
+}
+
+
+/* ========== 3. NAVIGATION BAR ========== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(12, 17, 27, 0.96);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    max-width: 1300px;
+    margin: auto;
+    padding: 18px 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.nav-links a {
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+#language-selector {
+    width: auto;
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+
+/* ========== 4. HERO SECTION ========== */
+
+.hero {
+    max-width: 1300px;
+    margin: auto;
+    min-height: 80vh;
+    padding: 100px 6% 80px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(54, 223, 180, 0.08),
+            transparent 55%
+        );
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.section-label {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 78px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    color: var(--text-muted);
+    font-size: 19px;
+    max-width: 720px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+/* ========== 5. BUTTONS ========== */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 24px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 650;
+    border: 1px solid transparent;
+    transition: var(--transition);
+    text-align: center;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: var(--background);
+}
+
+.btn-primary:not(:disabled):hover {
+    background: var(--accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(54, 223, 180, 0.18);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.btn-secondary:not(:disabled):hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+
+/* ========== 6. METHODOLOGY ========== */
+
+.methodology {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 60px;
+}
+
+.method-step {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 25px;
+    transition: var(--transition);
+}
+
+.method-step:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+}
+
+.method-step span {
+    display: block;
+    color: var(--accent);
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.method-step h3 {
+    font-size: 18px;
+}
+
+
+/* ========== 7. GENERAL SECTIONS ========== */
+
+.section {
+    max-width: 1300px;
+    margin: auto;
+    padding: 80px 6%;
+    border-top: 1px solid var(--border);
+}
+
+.section-heading {
+    max-width: 750px;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 750;
+    line-height: 1.25;
+    margin-bottom: 15px;
+}
+
+.section-heading p:not(.section-label) {
+    color: var(--text-muted);
+    font-size: 16px;
+}
+
+
+/* ========== 8. TRAINING LAB ========== */
+
+.challenge-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.challenge-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+
+    transition: var(--transition);
+}
+
+.challenge-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.challenge-card h3 {
+    font-size: 23px;
+    line-height: 1.3;
+}
+
+.challenge-card p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.challenge-card .technology {
+    color: var(--accent);
+    font-family: Consolas, monospace;
+    font-size: 13px;
+}
+
+.challenge-card .btn {
+    width: 100%;
+    margin-top: auto;
+}
+
+.case-number {
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.difficulty {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.beginner {
+    color: var(--success);
+    background: rgba(54, 223, 180, 0.10);
+}
+
+.intermediate {
+    color: var(--warning);
+    background: rgba(251, 191, 36, 0.10);
+}
+
+.advanced {
+    color: var(--danger);
+    background: rgba(248, 113, 113, 0.10);
+}
+
+
+/* ========== 9. INVESTIGATION WORKSPACE ========== */
+
+.investigation-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    margin-bottom: 22px;
+    min-width: 0;
+}
+
+.panel h3 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.panel label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.panel .btn {
+    margin-top: 20px;
+}
+
+#system-diagram {
+    min-height: 220px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#system-diagram svg,
+#system-diagram img {
+    width: 100%;
+    max-height: 340px;
+    object-fit: contain;
+}
+
+
+/* ========== 10. DIAGNOSTIC TOOLS ========== */
+
+#diagnostic-tools {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tool-btn {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 14px;
+    text-align: start;
+    transition: var(--transition);
+}
+
+.tool-btn:not(:disabled):hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.evidence-item {
+    background: var(--surface);
+    border-inline-start: 3px solid var(--accent);
+    border-radius: 6px;
+    padding: 14px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.evidence-item p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+
+/* ========== 11. VIRTUAL SERIAL MONITOR ========== */
+
+.serial-monitor {
+    background: #050a10;
+}
+
+.serial-monitor h3 {
+    color: var(--text-muted);
+    font-size: 12px;
+    font-family: Consolas, monospace;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+#serial-output {
+    color: var(--accent);
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+    min-height: 150px;
+    max-height: 300px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    direction: ltr;
+    text-align: left;
+}
+
+
+/* ========== 12. FORMS AND INPUTS ========== */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+textarea,
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    background: var(--background);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    transition: var(--transition);
+}
+
+textarea {
+    display: block;
+    resize: vertical;
+    min-height: 90px;
+}
+
+textarea:focus,
+input:focus,
+select:focus {
+    border-color: var(--accent);
+}
+
+textarea::placeholder,
+input::placeholder {
+    color: var(--text-muted);
+}
+
+input[type="radio"],
+input[type="checkbox"],
+input[type="range"] {
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin-top: 10px;
+}
+
+output {
+    color: var(--accent);
+    font-family: Consolas, monospace;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.option-item:hover {
+    border-color: var(--accent);
+}
+
+#project-form {
+    max-width: 850px;
+}
+
+#project-investigation {
+    margin-top: 30px;
+}
+
+
+/* ========== 13. DIAGNOSIS FEEDBACK ========== */
+
+#diagnosis-feedback:not(:empty) {
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.feedback-success {
+    color: var(--success);
+    background: rgba(54, 223, 180, 0.08);
+    border: 1px solid var(--success);
+}
+
+.feedback-error {
+    color: var(--danger);
+    background: rgba(248, 113, 113, 0.08);
+    border: 1px solid var(--danger);
+}
+
+.feedback-warning {
+    color: var(--warning);
+    background: rgba(251, 191, 36, 0.08);
+    border: 1px solid var(--warning);
+}
+
+
+/* ========== 14. INVESTIGATION REPORT ========== */
+
+#report-content {
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+#report-content h3 {
+    color: var(--accent);
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+#report-content ul,
+#report-content ol {
+    padding-inline-start: 24px;
+}
+
+#report-content p {
+    margin-bottom: 12px;
+}
+
+
+/* ========== 15. DEVELOPER PROFILE ========== */
+
+.developer-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+
+    background: linear-gradient(
+        135deg,
+        var(--panel),
+        var(--surface)
+    );
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 40px;
+}
+
+.developer-avatar {
+    width: 115px;
+    height: 115px;
+    min-width: 115px;
+    border-radius: 50%;
+
+    background: rgba(54, 223, 180, 0.08);
+    border: 2px solid var(--accent);
+    color: var(--accent);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.developer-info h2 {
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.developer-info p {
+    color: var(--text-muted);
+    margin-bottom: 12px;
+}
+
+.developer-info .section-label,
+.developer-info .developer-role {
+    color: var(--accent);
+}
+
+.developer-role {
+    font-weight: 600;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.contact-links a {
+    display: inline-block;
+    padding: 9px 18px;
+    color: var(--text);
+    font-size: 13px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.contact-links a:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+
+/* ========== 16. FOOTER ========== */
+
+.footer {
+    border-top: 1px solid var(--border);
+    padding: 40px 6%;
+    text-align: center;
+    background: var(--surface);
+}
+
+.footer .logo {
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+
+/* ========== 17. SCROLLBAR ========== */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+
+/* ========== 18. ARABIC RTL SUPPORT ========== */
+
+html[dir="rtl"] body {
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+html[dir="rtl"] .hero h1 {
+    letter-spacing: 0;
+    line-height: 1.5;
+}
+
+html[dir="rtl"] .section-label {
+    letter-spacing: 0;
+}
+
+html[dir="rtl"] .logo,
+html[dir="rtl"] .technology,
+html[dir="rtl"] .case-number {
+    direction: ltr;
+}
+
+html[dir="rtl"] .section-heading,
+html[dir="rtl"] .developer-info {
+    text-align: right;
+}
+
+html[dir="rtl"] #serial-output,
+html[dir="rtl"] #system-diagram {
+    direction: ltr;
+}
+
+
+/* ========== 19. TABLET RESPONSIVENESS ========== */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .challenge-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .methodology {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        min-height: auto;
+        padding-top: 80px;
+    }
+}
+
+
+/* ========== 20. MOBILE RESPONSIVENESS ========== */
+
+@media (max-width: 700px) {
+
+    html {
+        scroll-padding-top: 170px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 5%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .section {
+        padding: 55px 5%;
+    }
+
+    .challenge-grid,
+    .investigation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .methodology {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 35px;
+    }
+
+    .method-step {
+        padding: 18px;
+    }
+
+    .method-step h3 {
+        font-size: 15px;
+    }
+
+    .challenge-card,
+    .panel {
+        padding: 22px;
+    }
+
+    .developer-card {
+        flex-direction: column;
+        align-items: center;
+        padding: 25px;
+        gap: 22px;
+        text-align: center;
+    }
+
+    .developer-info h2 {
+        font-size: 28px;
+    }
+
+    .contact-links {
+        justify-content: center;
+    }
+
+    html[dir="rtl"] .developer-info {
+        text-align: center;
+    }
+}
+
+
+/* ========== 21. REDUCED MOTION ========== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+
+/* ========== 22. SERIAL MONITOR LOG COLORS ========== */
+
+/* Blue: system initialization */
+
+.log-boot {
+    color: #60a5fa;
+}
+
+
+/* Turquoise: normal operation */
+
+.log-ok {
+    color: #36dfb4;
+}
+
+
+/* Gray: general information */
+
+.log-info {
+    color: #94a3b8;
+}
+
+
+/* Red: system errors */
+
+.log-error {
+    color: #f87171;
+    font-weight: 600;
+}
+
+
+/* Yellow: warnings */
+
+.log-warning {
+    color: #fbbf24;
+    font-weight: 600;
+}
+
+
+/* Green: successful operations */
+
+.log-success {
+    color: #22c55e;
+    font-weight: 600;
+}
+
+
+/* Purple: diagnostic tests */
+
+.log-test {
+    color: #c084fc;
+}
+
+
+/* Light blue: measurement results */
+
+.log-result {
+    color: #38bdf8;
+}
+
+
+/* Default serial monitor messages */
+
+.log-default {
+    color: #36dfb4;
+}
+
+
+/* =========================================
+   END OF ROOTCAUSE STYLESHEET
+   ========================================= */
