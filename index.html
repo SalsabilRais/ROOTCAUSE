@@ -11,7 +11,14 @@
 
     <title>ROOTCAUSE | Engineering Reasoning Lab</title>
 
-    <link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="learning.css">
+<link rel="stylesheet" href="investigation.css">
+<link rel="stylesheet" href="simulation.css">
+
+<link rel="stylesheet" href="safety.css">
+<link rel="stylesheet" href="home.css">
 </head>
 
 <body>
@@ -26,12 +33,29 @@
                 ROOT<span>CAUSE</span>
             </a>
 
-            <ul class="nav-links">
-                <li><a href="#home" data-i18n="navHome">Home</a></li>
-                <li><a href="#training" data-i18n="navTraining">Training Lab</a></li>
-                <li><a href="#real-project" data-i18n="navReal">Real Project Lab</a></li>
-                <li><a href="#about" data-i18n="navAbout">About</a></li>
-            </ul>
+
+
+
+<ul class="nav-links">
+
+    <li><a href="#home" data-i18n="navHome">Home</a></li>
+
+    <li><a href="#learning">Learning Lab</a></li>
+
+    <li><a href="#training" data-i18n="navTraining">Training Lab</a></li>
+<li><a href="#simulation">Simulation Lab</a></li>
+
+<li><a href="#safety">Safety Checker</a></li>
+
+    <li><a href="#free-investigation">Intelligent Lab</a></li>
+
+    <li><a href="#real-project" data-i18n="navReal">Real Project Lab</a></li>
+
+    <li><a href="#about" data-i18n="navAbout">About</a></li>
+
+</ul>
+
+
 
             <select id="language-selector" aria-label="Language">
                 <option value="en">English</option>
@@ -101,6 +125,7 @@
                     <h3 data-i18n="understand">Understand</h3>
                 </div>
 
+
                 <div class="method-step">
                     <span>04</span>
                     <h3 data-i18n="solve">Solve</h3>
@@ -110,6 +135,9 @@
 
         </section>
 
+        <!-- INTERACTIVE LEARNING LAB -->
+
+        <section id="learning"></section>
 
         <!-- ================= TRAINING LAB ================= -->
 
@@ -394,9 +422,15 @@
             </button>
 
         </section>
+<!-- ================= VIRTUAL PROTOTYPING LAB ================= -->
+<section id="simulation"></section>
 
+<!-- ELECTRICAL SAFETY CHECKER -->
 
-        <!-- ================= REAL PROJECT LAB ================= -->
+<section id="safety"></section><!-- ================= INTELLIGENT INVESTIGATION LAB ================= -->
+
+<section id="free-investigation"></section>
+<!-- ================= REAL PROJECT LAB ================= -->
 
         <section id="real-project" class="section">
 
@@ -663,12 +697,19 @@
     </footer>
 
 
+
     <!-- ================= JAVASCRIPT FILES ================= -->
 
     <script src="translations.js" defer></script>
     <script src="challenges.js" defer></script>
     <script src="app.js" defer></script>
-
+    <script src="learning.js" defer></script>
+    <script src="investigation.js" defer></script>
+ <script src="mentor.js" defer></script>
+<script src="simulation.js" defer></script>
+<script src="safety.js" defer></script>
+<script src="home.js" defer></script>
 </body>
 
 </html>
+

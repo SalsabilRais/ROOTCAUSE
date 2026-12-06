@@ -1,0 +1,346 @@
+
+#learning {
+    --lab-bg: #0c111b;
+    --lab-panel: #172233;
+    --lab-border: #293648;
+    --lab-accent: #36dfb4;
+    --lab-text: #e2e8f0;
+    --lab-muted: #94a3b8;
+    color: var(--lab-text);
+    max-width: 1250px;
+    margin: 60px auto;
+    padding: 24px;
+    scroll-margin-top: 90px;
+}
+
+#learning * {
+    box-sizing: border-box;
+}
+
+#learning h2 {
+    font-size: clamp(26px, 4vw, 38px);
+    margin-bottom: 12px;
+}
+
+#learning h3 {
+    margin: 10px 0;
+}
+
+.learning-eyebrow {
+    color: var(--lab-accent);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.learning-description {
+    color: var(--lab-muted);
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.learning-card {
+    display: block;
+    text-align: start;
+    width: 100%;
+    background: var(--lab-panel);
+    border: 1px solid var(--lab-border);
+    border-radius: 14px;
+    padding: 20px;
+    color: var(--lab-text);
+    cursor: pointer;
+    transition: transform .2s, border-color .2s;
+}
+
+.learning-card:hover,
+.learning-card.active {
+    transform: translateY(-3px);
+    border-color: var(--lab-accent);
+}
+
+.learning-card-icon {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.learning-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--lab-muted);
+}
+
+.learning-open {
+    display: block;
+    color: var(--lab-accent);
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.learning-workspace {
+    background: var(--lab-panel);
+    border: 1px solid var(--lab-border);
+    border-radius: 16px;
+    margin-top: 30px;
+    padding: 24px;
+}
+
+.learning-workspace[hidden] {
+    display: none;
+}
+
+.learning-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.learning-screen {
+    background: #080d16;
+    border: 1px solid var(--lab-border);
+    border-radius: 12px;
+    padding: 16px;
+    overflow: hidden;
+}
+
+.learning-screen svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.learning-controls {
+    background: var(--lab-bg);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.learning-control {
+    margin-bottom: 20px;
+}
+
+.learning-control label {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.learning-control input[type="range"] {
+    width: 100%;
+    accent-color: var(--lab-accent);
+    cursor: pointer;
+}
+
+.learning-control select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    background: var(--lab-panel);
+    border: 1px solid var(--lab-border);
+    color: var(--lab-text);
+}
+
+.learning-value {
+    color: var(--lab-accent);
+    font-family: monospace;
+    font-weight: bold;
+}
+
+.learning-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 10px;
+    margin: 16px 0;
+}
+
+.learning-metric {
+    background: var(--lab-bg);
+    border: 1px solid var(--lab-border);
+    border-radius: 9px;
+    padding: 14px;
+}
+
+.learning-metric small {
+    display: block;
+    font-size: 11px;
+    color: var(--lab-muted);
+    margin-bottom: 8px;
+}
+
+.learning-metric strong {
+    font-family: monospace;
+    font-size: 20px;
+    color: var(--lab-accent);
+    overflow-wrap: anywhere;
+}
+
+.learning-formula {
+    padding: 15px;
+    background: var(--lab-bg);
+    border-inline-start: 3px solid var(--lab-accent);
+    color: var(--lab-accent);
+    font-family: monospace;
+    border-radius: 5px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.learning-theory {
+    margin-top: 20px;
+    line-height: 1.8;
+    color: var(--lab-muted);
+}
+
+.learning-button {
+    background: var(--lab-accent);
+    color: #0c111b;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 4px;
+}
+
+.learning-button:hover {
+    filter: brightness(1.1);
+}
+
+.learning-button.secondary {
+    background: transparent;
+    color: var(--lab-text);
+    border: 1px solid var(--lab-border);
+}
+
+.learning-bits {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 22px 0;
+    direction: ltr;
+}
+
+.learning-bit {
+    background: #1e293b;
+    color: #94a3b8;
+    border: 1px solid #475569;
+    width: 48px;
+    height: 64px;
+    border-radius: 7px;
+    font-family: monospace;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.learning-bit.active {
+    background: var(--lab-accent);
+    color: #0c111b;
+    border-color: var(--lab-accent);
+    box-shadow: 0 0 12px #36dfb433;
+}
+
+.learning-bit small {
+    display: block;
+    font-size: 10px;
+    margin-bottom: 6px;
+}
+
+.learning-quiz {
+    background: var(--lab-bg);
+    border: 1px solid var(--lab-border);
+    border-radius: 12px;
+    margin-top: 24px;
+    padding: 20px;
+}
+
+.learning-quiz-option {
+    display: block;
+    width: 100%;
+    text-align: start;
+    color: var(--lab-text);
+    background: var(--lab-panel);
+    border: 1px solid var(--lab-border);
+    padding: 12px;
+    border-radius: 7px;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.learning-quiz-option:hover {
+    border-color: var(--lab-accent);
+}
+
+.learning-feedback {
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.learning-feedback.correct {
+    color: #36dfb4;
+}
+
+.learning-feedback.incorrect {
+    color: #fbbf24;
+}
+
+.learning-note {
+    font-size: 12px;
+    color: var(--lab-muted);
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+.learning-stage {
+    color: var(--lab-accent);
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 16px 0 10px;
+}
+
+@media (max-width: 900px) {
+    .learning-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .learning-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    #learning {
+        padding: 12px;
+    }
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-workspace {
+        padding: 12px;
+    }
+
+    .learning-bit {
+        width: 32px;
+        height: 50px;
+        font-size: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .learning-card {
+        transition: none;
+    }
+}

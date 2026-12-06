@@ -1,0 +1,386 @@
+
+/* =========================================
+   ROOTCAUSE V2 - HOME PAGE
+   ========================================= */
+
+.header .navbar {
+    width: 96%;
+    max-width: 1500px;
+    margin: auto;
+    padding: 18px 12px;
+    gap: 20px;
+}
+
+.header .logo {
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+.header .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(10px, 1.5vw, 24px);
+    flex-wrap: wrap;
+}
+
+.header .nav-links a {
+    font-size: 13px;
+    white-space: nowrap;
+    transition: color .2s;
+}
+
+.header .nav-links a:hover {
+    color: #36dfb4;
+}
+
+#language-selector {
+    font-size: 13px;
+    padding: 10px;
+}
+
+
+/* HERO SECTION */
+
+#home.hero {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    align-items: center;
+    gap: 35px;
+
+    min-height: auto;
+    padding: 75px 6% 50px;
+
+    background:
+        radial-gradient(
+            circle at 85% 30%,
+            #36dfb412,
+            transparent 45%
+        ),
+        #0e131b;
+}
+
+#home .hero-content {
+    max-width: 850px;
+    width: 100%;
+}
+
+#home h1 {
+    font-size: clamp(32px, 4.1vw, 65px);
+    font-weight: 900;
+    line-height: 1.18;
+    letter-spacing: -1.8px;
+    margin: 24px 0;
+}
+
+#home h1 span {
+    display: block;
+}
+
+#home h1 .hero-accent {
+    color: #36dfb4;
+}
+
+#home .hero-description {
+    color: #94a3b8;
+    font-size: 17px;
+    line-height: 1.85;
+    max-width: 650px;
+}
+
+#home .hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+#home .section-label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+
+/* ELECTRONIC CHIP ANIMATION */
+
+.rc-hero-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rc-hero-visual svg {
+    width: 100%;
+    max-width: 440px;
+    overflow: visible;
+}
+
+.rc-orbit {
+    transform-origin: 200px 200px;
+    animation: rc-rotate 35s linear infinite;
+}
+
+.rc-chip {
+    animation: rc-glow 3s ease-in-out infinite;
+}
+
+.rc-node {
+    animation: rc-pulse 2s ease-in-out infinite;
+}
+
+@keyframes rc-rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rc-glow {
+    0%, 100% {
+        filter: drop-shadow(0 0 6px #36dfb444);
+    }
+
+    50% {
+        filter: drop-shadow(0 0 22px #36dfb488);
+    }
+}
+
+@keyframes rc-pulse {
+    0%, 100% {
+        opacity: .35;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+
+/* ENGINEERING METHODOLOGY */
+
+#home .methodology {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: none;
+    margin: 15px 0 0;
+}
+
+
+/* PLATFORM STATISTICS */
+
+.rc-home-stats {
+    grid-column: 1 / -1;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    border-top: 1px solid #293648;
+    border-bottom: 1px solid #293648;
+
+    padding: 26px 0;
+    gap: 15px;
+}
+
+.rc-stat {
+    text-align: center;
+}
+
+.rc-stat strong {
+    display: block;
+    color: #36dfb4;
+    font-size: 34px;
+    font-weight: 900;
+}
+
+.rc-stat span {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+
+/* ENGINEERING WORKSPACE */
+
+.rc-workspace {
+    grid-column: 1 / -1;
+    margin-top: 20px;
+}
+
+.rc-workspace h2 {
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+.rc-lab-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.rc-lab-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    padding: 24px;
+
+    background: #172233;
+    border: 1px solid #293648;
+    border-radius: 14px;
+
+    color: #e2e8f0;
+    text-decoration: none;
+
+    transition:
+        transform .2s,
+        border-color .2s;
+}
+
+.rc-lab-card:hover {
+    transform: translateY(-5px);
+    border-color: #36dfb4;
+}
+
+.rc-lab-icon {
+    color: #36dfb4;
+    font-family: monospace;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.rc-lab-card h3 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.rc-lab-card p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.rc-lab-link {
+    color: #36dfb4;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    #home.hero {
+        padding: 45px 5%;
+    }
+
+    .rc-lab-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header .navbar {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .header .nav-links {
+        order: 3;
+        width: 100%;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding: 10px 0;
+    }
+}
+
+@media (max-width: 650px) {
+    #home.hero {
+        grid-template-columns: 1fr;
+        padding: 35px 5%;
+    }
+
+    #home h1 {
+        font-size: 36px;
+        letter-spacing: -1px;
+    }
+
+    .rc-hero-visual svg {
+        max-width: 270px;
+    }
+
+    .rc-home-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rc-lab-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #home .hero-description {
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rc-orbit,
+    .rc-chip,
+    .rc-node {
+        animation: none;
+    }
+
+    .rc-lab-card {
+        transition: none;
+    }
+}
+
+/* Final mobile optimization */
+
+@media (max-width: 650px) {
+
+    .header .navbar {
+        padding: 12px 8px;
+        gap: 10px;
+    }
+
+    .header .logo {
+        font-size: 22px;
+    }
+
+    .header .nav-links {
+        gap: 14px;
+        padding: 8px 0;
+        margin: 0;
+        scrollbar-width: none;
+    }
+
+    .header .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .header .nav-links a {
+        font-size: 12px;
+    }
+
+    #home.hero {
+        padding: 28px 5%;
+        gap: 20px;
+    }
+
+    #home h1 {
+        font-size: clamp(26px, 8vw, 36px);
+        line-height: 1.2;
+    }
+
+    #home .hero-buttons {
+        flex-direction: column;
+    }
+
+    #home .hero-buttons a {
+        width: 100%;
+        text-align: center;
+    }
+}

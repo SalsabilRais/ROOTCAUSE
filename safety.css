@@ -1,0 +1,220 @@
+
+#safety {
+    --safe-bg: #0c111b;
+    --safe-panel: #172233;
+    --safe-border: #293648;
+    --safe-accent: #36dfb4;
+    --safe-text: #e2e8f0;
+    --safe-muted: #94a3b8;
+
+    max-width: 1250px;
+    margin: 60px auto;
+    padding: 24px;
+    color: var(--safe-text);
+    scroll-margin-top: 100px;
+}
+
+#safety * {
+    box-sizing: border-box;
+}
+
+.safe-eyebrow {
+    color: var(--safe-accent);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.safe-description {
+    color: var(--safe-muted);
+    line-height: 1.8;
+    margin: 15px 0 25px;
+}
+
+.safe-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.safe-panel {
+    background: var(--safe-panel);
+    border: 1px solid var(--safe-border);
+    padding: 24px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.safe-panel h3 {
+    margin: 10px 0 20px;
+}
+
+.safe-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.safe-field {
+    margin-bottom: 15px;
+}
+
+.safe-field label {
+    display: block;
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+#safety input,
+#safety textarea {
+    width: 100%;
+    background: var(--safe-bg);
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 12px;
+    color: var(--safe-text);
+    font-size: 14px;
+}
+
+#safety input:focus,
+#safety textarea:focus {
+    outline: 1px solid var(--safe-accent);
+}
+
+.safe-button {
+    background: var(--safe-accent);
+    color: #0c111b;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+.safe-button:hover {
+    filter: brightness(1.1);
+}
+
+.safe-button.secondary {
+    background: transparent;
+    border: 1px solid #475569;
+    color: var(--safe-text);
+}
+
+.safe-result {
+    background: var(--safe-bg);
+    border-inline-start: 4px solid #64748b;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 18px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.safe-result.ok {
+    border-inline-start-color: #36dfb4;
+    color: #6ee7b7;
+}
+
+.safe-result.warning {
+    border-inline-start-color: #fbbf24;
+    color: #fcd34d;
+}
+
+.safe-result.danger {
+    border-inline-start-color: #f87171;
+    color: #fca5a5;
+}
+
+.safe-warning {
+    background: #fbbf2409;
+    border: 1px solid #fbbf2444;
+    color: #fbbf24;
+    padding: 16px;
+    border-radius: 10px;
+    margin: 20px 0;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+.safe-note {
+    color: var(--safe-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.safe-equation {
+    text-align: center;
+    background: var(--safe-bg);
+    color: var(--safe-accent);
+    padding: 14px;
+    border-radius: 8px;
+    font-family: Consolas, monospace;
+    margin: 15px 0;
+}
+
+#safe-diagram {
+    min-height: 240px;
+    font-family: Consolas, monospace;
+    direction: ltr;
+    text-align: left;
+    resize: vertical;
+}
+
+.safe-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+@media (max-width: 850px) {
+    .safe-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    #safety {
+        padding: 12px;
+    }
+
+    .safe-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .safe-panel {
+        padding: 15px;
+    }
+}
+
+/* Interactive voltage divider diagram */
+
+.safe-circuit-visual {
+    background: #0c111b;
+    border: 1px solid #293648;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.safe-circuit-visual svg {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: 240px;
+    margin: auto;
+}
+
+#safe-svg-vout {
+    color: #36dfb4;
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
